@@ -37,4 +37,4 @@ I provide this script and image without warranty etc.
 
 # Shouts
 
-Thanks to travistyoj, and also debugmode's triforce tools script. As travistyoj says: he's done the heavy lifting this is just an interface for his work. 
+Thanks to travistyoj, and debugmode's triforce tools script. As travistyoj says: debugmode's done the heavy lifting this is just an interface for his work. 
