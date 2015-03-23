@@ -14,11 +14,14 @@ Piforce-Single uses debugmode's triforce tools to load a NetDIMM board with bina
 
 You will need the following items to use Piforce-Single:
 
-A Raspberry Pi - http://www.raspberrypi.org/
-An SD Card (4GB or greater, but any additional space wont be used)
-A Naomi, Triforce, or Chihiro arcade system.
-A Netdimm with a zero-key security PIC installed. I cannot provide links for this, but a modicum of Google-fu will get you what you need. The netdimm will need to be configured in static mode with an IP address of 192.168.1.2, netmask of 255.255.255.0, and gateway of 192.168.1.1.
-A crossover cable
+- A Raspberry Pi - http://www.raspberrypi.org/
+- An SD Card (4GB or greater, but any additional space wont be used)
+- A Naomi, Triforce, or Chihiro arcade system.
+- A Netdimm with a zero-key security PIC installed. 
+- A crossover cable
+
+The netdimm will need to be configured in static mode with an IP address of 192.168.1.2, netmask of 255.255.255.0, and gateway of 192.168.1.1.
+
 
 # Installation
 
