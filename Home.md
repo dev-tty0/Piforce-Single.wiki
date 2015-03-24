@@ -27,6 +27,11 @@ You will need the following items to use Piforce-Single:
 The netdimm will need to be configured in static mode with an IP address of 192.168.1.2, netmask of 255.255.255.0, and gateway of 192.168.1.1.
 
 
+# Download
+
+The image can be downloaded here:
+http://www.mediafire.com/download/tfpbeupbpd602cx/Piforce-Single_v1.0.zip
+
 # Installation
 
 All that is needed is to write the image, and hook everything up. Installing the SD card image is the same as for any other raspberry pi install, so if you are familiar with that, then you are good to go, of not, there are a bunch of guides for whatever OS you are running here:
