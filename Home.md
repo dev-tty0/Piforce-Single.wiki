@@ -2,15 +2,17 @@
 
 Piforce-Single is a raspberry pi image which loads a single game to a Triforce, Naomi, or Chihiro arcade system. The advantages of this system are:
 
-- fast boot times 
+- fast boot times (< 12 seconds on raspberry pi2!)
 - no soldering required
-- just the netdimm, a crossover cable, raspberry pi and a sdcard required
-- supports rasperry pi 1 & 2
+- just the netdimm, a crossover cable, raspberry pi and a SD card required
+- supports raspberry pi 1 & 2
 
 
-Piforce-Single uses debugmode's triforce tools to load a NetDIMM board with binaries for a Triforce, Naomi, or Chihiro arcade system. A single game is loaded every time, which means that no soldering or additional components other than the raspberry pi and a SD card are required, and loading times are fast (around 12 seconds for raspberry pi2, and 22 for raspberry pi1)
+Piforce-Single uses debugmode's triforce tools to load a NetDIMM board with binaries for a Triforce, Naomi, or Chihiro arcade system. A single game is loaded every time, which means that no soldering or additional components other than the raspberry pi and a SD card are required to netboot a game.
 
-# Usage
+loading times are fast (around 12 seconds for raspberry pi2, and 22 for raspberry pi1)
+
+# Requirements
 
 You will need the following items to use Piforce-Single:
 
@@ -28,7 +30,9 @@ The netdimm will need to be configured in static mode with an IP address of 192.
 All that is needed is to write the image, and hook everything up. Installing the SD card image is the same as for any other raspberry pi install, so if you are familiar with that, then you are good to go, of not, there are a bunch of guides for whatever OS you are running here:
 http://www.raspberrypi.org/documentation/installation/installing-images/
 
-Once done, the card can be used in Windows/Linux/OSx, and there is a /rom directory where the game you own should be placed. 
+Once done, the card can be used in Windows/Linux/OSx, and there is a /rom directory where the game you own should be copied. 
+
+# Usage
 
 On powerup, the raspberry pi will automatically send the game to the naomi.
 
