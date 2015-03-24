@@ -6,6 +6,8 @@ Piforce-Single is a raspberry pi image which loads a single game to a Triforce, 
 - no soldering required
 - just the netdimm, a crossover cable, raspberry pi and a SD card required
 - supports raspberry pi 1 & 2
+- no need to use a partition manager to re-size the card
+- simple installation and useage
 
 
 Piforce-Single uses debugmode's triforce tools to load a NetDIMM board with binaries for a Triforce, Naomi, or Chihiro arcade system. A single game is loaded every time, which means that no soldering or additional components other than the raspberry pi and a SD card are required to netboot a game.
